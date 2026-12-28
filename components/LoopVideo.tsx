@@ -24,5 +24,5 @@ export function LoopVideo({ id, playing }: { id: string; playing: boolean }) {
     io.observe(v);
     return () => io.disconnect();
   }, [playing]);
-  return <video ref={ref} src={`/media/${id}-loop.mp4`} poster={`/media/${id}.jpg`} muted loop playsInline preload="none" tabIndex={-1} aria-hidden="true" />;
+  return <video ref={ref} src={`/media/${id}-loop.mp4`} poster={`/media/${id}.jpg`} muted loop playsInline preload="none" disablePictureInPicture onContextMenu={(e) => e.preventDefault()} tabIndex={-1} aria-hidden="true" />;
 }

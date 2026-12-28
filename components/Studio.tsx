@@ -25,6 +25,9 @@ export function Studio({ children }: { children: ReactNode }) {
             src={`/media/${video.id}.mp4`}
             poster={`/media/${video.id}.jpg`}
             controls autoPlay playsInline
+            controlsList="nodownload noremoteplayback"
+            disablePictureInPicture
+            onContextMenu={(e) => e.preventDefault()}
           />
         )}
       </Modal>

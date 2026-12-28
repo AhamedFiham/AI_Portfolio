@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { StartButton } from "@/components/Buttons";
+import { Contact } from "@/components/Contact";
 import { Hero } from "@/components/Hero";
 import { Plus } from "@/components/Icons";
 import { Proof } from "@/components/Proof";
@@ -15,7 +16,7 @@ export default function Page() {
         <div className="wrap">
           <a className="brand" href="#top"><Image className="avatar" src="/profile.webp" alt="" width={48} height={48} priority />{site.name}</a>
           <nav aria-label="Main">
-            <a href="#work">Work</a><a href="#results">Results</a><a href="#faq">FAQ</a>
+            <a href="#work">Work</a><a href="#results">Results</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
           </nav>
           <StartButton variant="black" />
         </div>
@@ -50,11 +51,12 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="closing">
+        <section className="closing" id="contact">
           <Image className="avatar" src="/profile.webp" alt="" width={112} height={112} />
           <h2>Skip the shoot.</h2>
           <p>Tell us the idea and we&rsquo;ll make the video.</p>
           <StartButton variant="white" />
+          <Contact />
         </section>
       </main>
       <footer className="footer"><div className="wrap"><span>&copy; {new Date().getFullYear()} {site.name}</span><a href="#top">Back to top</a></div></footer>

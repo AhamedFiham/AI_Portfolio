@@ -2,13 +2,19 @@
 
 export const site = {
   name: "FihamDev",
-  // Used for link previews once the site is live, e.g. "https://fiham.dev"
-  url: "http://localhost:3000",
+  // Used for link previews. On Vercel this is the live address, custom domain included.
+  url: process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000",
 
   // Fill in at least one. The "Start a project" form sends briefs here.
   // While both are empty the form lets visitors copy their brief instead.
-  email: "", // e.g. "hello@yourdomain.com"
+  email: "usafiham@gmail.com",
   whatsapp: "", // digits only with country code, e.g. "94771234567"
+
+  // Usernames only, without the @. Leave empty to hide the link.
+  x: "FihamDev",
+  instagram: "",
 };
 
 export type Screenshot = { src: string; width: number; height: number; alt: string };
